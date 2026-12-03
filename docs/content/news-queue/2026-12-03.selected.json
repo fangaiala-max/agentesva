@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-03",
+  "count": 3,
+  "selected": [
+    {
+      "titulo": "OpenAI just dropped the cost of Dots by $80 a month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "fecha": "2026-12-02T14:30:00.000Z",
+      "resumen": "Screenshots of the new activity tracker coming to OpenAI’s Dots.\t\n\nOpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European E",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "openai-just-dropped-the-cost-of-dots-by-80-a-month",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 1,
+        "freshness": 0.6074615277777777,
+        "authority": 0.9
+      },
+      "score": 0.4811,
+      "tema": "Asistentes"
+    },
+    {
+      "titulo": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "fecha": "2026-12-02T19:01:43.000Z",
+      "resumen": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes.\nGoogle says Aira, a service that connects bli",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "google-says-its-new-gemini-4-voice-model-is-faster-and-can-s",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.7332562808641976,
+        "authority": 0.9
+      },
+      "score": 0.4,
+      "tema": "Código"
+    },
+    {
+      "titulo": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "fecha": "2026-12-02T12:27:57.000Z",
+      "resumen": "Favorite sources will be marked with a blue tick badge in Google’s AI Mode and AI Overviews results. | Image: Google\t\n\nGoogle is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites ac",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "google-makes-it-easier-to-find-your-favorite-websites-in-sea",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.5509568981481482,
+        "authority": 0.9
+      },
+      "score": 0.3726,
+      "tema": "Automatización"
+    }
+  ]
+}
