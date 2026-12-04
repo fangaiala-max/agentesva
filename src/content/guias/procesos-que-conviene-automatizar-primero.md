@@ -2,7 +2,7 @@
 titulo: "Qué procesos conviene automatizar primero en una empresa"
 descripcion: "Matriz práctica para priorizar automatizaciones por volumen, reglas, impacto y riesgo, con ejemplos de primeros proyectos."
 fecha: 2026-08-05
-actualizado: 2026-08-05
+actualizado: 2026-12-04
 tema: Priorización de procesos
 respuesta: "Automatiza primero tareas frecuentes, basadas en reglas, con datos accesibles y un resultado medible. Evita comenzar por procesos poco entendidos, excepcionales o de alto riesgo. Puntúa cada candidato por volumen, tiempo, errores, impacto, facilidad de integración y riesgo; elige un proyecto visible que pueda demostrar valor pronto."
 puntosClave:
@@ -73,3 +73,16 @@ Pospón decisiones con consecuencias importantes si no hay supervisión, tareas 
 ## Criterios de éxito del piloto
 
 Define una línea base: minutos por caso, plazo total, errores, recontactos y volumen. Acordad un objetivo y una regla de parada. Durante el piloto, registra ejecuciones, excepciones y correcciones humanas. Al cierre, decide si estandarizar, ampliar, rediseñar o retirar. Un piloto que revela que el proceso necesita cambios también evita una inversión mayor equivocada.
+
+## Si el problema es el seguimiento comercial
+
+Imagina que las consultas llegan, pero al final del día nadie sabe cuáles siguen esperando respuesta. Es un caso distinto de no recibir consultas: automatizar el seguimiento organiza la demanda existente; no crea demanda por sí solo.
+
+Para decidir si empezar aquí, reúne una muestra de solicitudes recientes y comprueba:
+
+1. Cuántas quedaron sin responsable o sin próxima acción.
+2. Cuánto tiempo exige registrar y preparar cada respuesta, incluida la revisión.
+3. Si el formulario o buzón y el CRM permiten la conexión con los permisos disponibles.
+4. Quién atenderá los casos que no puedan avanzar y cómo volverá al proceso manual si falla el flujo.
+
+Acota el primer ensayo a un canal y un CRM. Si el problema desaparece usando una función nativa, evita añadir otra herramienta. Si requiere conectar sistemas, [revisa el alcance de seguimiento comercial](/servicios/automatizacion-ventas/) y [compara el caso normal con una excepción en la demo](/es/#demo), seleccionando Ventas. Son ejemplos ficticios, no resultados de clientes.

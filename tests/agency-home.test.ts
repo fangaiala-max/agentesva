@@ -18,10 +18,10 @@ it.each(DEMO_MODE_KEYS.flatMap(mode => (['standard', 'exception'] as const).map(
   clean = setupAutomationDemo(root()); click(`[data-demo-mode="${mode}"]`);
   const select = document.querySelector<HTMLSelectElement>('select')!; select.value = example; select.dispatchEvent(new Event('change'));
   click('[data-demo-run]'); expect(root().dataset.state).toBe('running'); vi.advanceTimersByTime(3000);
-  expect(root().dataset.state).toBe('complete'); expect(document.querySelector('[data-demo-result]')!.textContent).toBe(DEMO_MODES[mode].examples[example].result);
+  expect(root().dataset.state).toBe(mode === 'sales' && example === 'exception' ? 'blocked' : 'complete'); expect(document.querySelector('[data-demo-result]')!.textContent).toBe(DEMO_MODES[mode].examples[example].result);
   expect(document.querySelector('[data-demo-handoff]')!.textContent).toBe(DEMO_MODES[mode].examples[example].handoff);
   expect(fetch).not.toHaveBeenCalled();
-  click('[data-demo-run]'); vi.advanceTimersByTime(3000); expect(root().dataset.state).toBe('complete');
+  click('[data-demo-run]'); vi.advanceTimersByTime(3000); expect(root().dataset.state).toBe(mode === 'sales' && example === 'exception' ? 'blocked' : 'complete');
   click('[data-demo-reset]'); expect(root().dataset.state).toBe('idle'); expect(vi.getTimerCount()).toBe(0);
 });
 it('cancels previous playback when switching modes and supports roving keyboard focus', () => {

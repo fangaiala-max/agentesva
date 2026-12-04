@@ -1,0 +1,19 @@
+{
+  "retrievedAt": "2026-12-04",
+  "scope": "EJEMPLO FICTICIO: AgentesVA; no representa registros ni resultados reales",
+  "counts": {
+    "records": 2,
+    "reviewedTests": 1,
+    "pendingTestReview": 1,
+    "reviewedNonTests": 0,
+    "missingFollowup": 0
+  },
+  "verifiedStages": {},
+  "interpretation": "Snapshot of reviewed CRM records, not website conversions or total business revenue. Stage evidence references are operator attestations, not independently verified by this script.",
+  "missingSources": [
+    "GA4 authenticated export",
+    "GSC authenticated export",
+    "Meta Insights authenticated export",
+    "Conversations and billing reconciliation"
+  ]
+}

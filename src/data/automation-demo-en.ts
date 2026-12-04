@@ -1,5 +1,6 @@
+import { SALES_DEMO } from './automation-demo-sales';
 export type DemoMode = 'attention' | 'sales' | 'operations';
-export type DemoExample = 'standard' | 'exception';
+export type DemoExample = 'standard' | 'exception' | 'duplicate' | 'provider_failure';
 export const DEMO_MODES = {
   attention: {
     label: 'Support', icon: '↗', title: 'One question. One clear next step.',
@@ -13,13 +14,8 @@ export const DEMO_MODES = {
   },
   sales: {
     label: 'Sales', icon: '↗', title: 'Turn interest into an organized opportunity.',
-    description: 'Extract useful information, update the CRM, and prepare follow-up with context.',
     href: '/services/sales/', service: 'sales_automation', cluster: 'sales',
-    steps: ['Request received', 'Data extracted', 'CRM updated', 'Follow-up prepared'],
-    examples: {
-      standard: { label: 'Quote request', inputLabel: 'Sample request', input: 'We are a studio of 8 people. We want to connect our forms and CRM. Our budget is €2,000 and we would like to start this month.', reference: 'OP-013', category: 'Qualified request', result: 'The opportunity is recorded in the sample CRM. A call is prepared to review scope and feasibility. No proposal has been approved.', fields: [['Team', '8 people'], ['Stated budget', '€2,000'], ['Interest', 'Forms + CRM']], status: 'Follow-up awaiting approval', handoff: 'A person reviews the fit before making contact.' },
-      exception: { label: 'Scope still unclear', inputLabel: 'Incomplete request', input: 'We want to automate the whole business. How much does it cost?', reference: 'OP-014', category: 'Missing context', result: 'Questions are prepared about the process, tools, frequency, and owner. A quote is not calculated from insufficient information.', fields: [['Process', 'To be defined'], ['Budget', 'Not provided'], ['Next step', 'Scope review']], status: 'Sales review required', handoff: 'The team clarifies the scope before proposing a solution.' },
-    },
+    ...SALES_DEMO.en,
   },
   operations: {
     label: 'Operations', icon: '▤', title: 'Data in place. Exceptions in view.',

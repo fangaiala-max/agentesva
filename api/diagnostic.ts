@@ -78,6 +78,9 @@ function diagnosticProperties(
   submissionId: string,
   submittedAt: string,
 ) {
+  // Reserved operational marker only; no client-supplied qualification or QA boolean.
+  // Never emit false: retries must preserve a reviewer-set test checkbox.
+  const isQa = /^AGENTESVA-QA-[a-zA-Z0-9_-]+$/i.test(submissionId);
   const resultNames = {
     qualified_call: 'Llamada cualificada',
     paid_workshop: 'Taller de alcance',
@@ -96,6 +99,7 @@ function diagnosticProperties(
     low: '🔵 Cool 20-39',
   } as const;
   const notes = [
+    ...(isQa ? ['QA: identificador reservado; excluir de resultados comerciales tras revisión.'] : []),
     `Negocio: ${answers.businessType}`,
     `Equipo: ${answers.teamSize}`,
     `Objetivo: ${answers.goal}`,
@@ -114,6 +118,7 @@ function diagnosticProperties(
   ].join('\n');
 
   return {
+    ...(isQa ? { 'Registro de prueba': { checkbox: true } } : {}),
     Lead: { title: [{ text: { content: contact.name } }] },
     Contacto: richText(contact.name),
     Email: { email: contact.email },

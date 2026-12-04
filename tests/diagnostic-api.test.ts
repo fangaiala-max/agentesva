@@ -127,6 +127,25 @@ describe('diagnostic API', () => {
     });
   });
 
+  it('marks reserved QA submissions without trusting client qualification or flags', async () => {
+    const res = makeRes();
+    await handler(makeReq({ body: { ...validBody(), submissionId: 'AGENTESVA-QA-2026-12-04T10-00-00', isTest: false, qualificationBand: 'low' } }), res);
+    expect(res.statusCode).toBe(200);
+    const payload = JSON.parse(fetchMock.mock.calls[1][1].body);
+    expect(payload.properties['Registro de prueba']).toEqual({ checkbox: true });
+    expect(payload.properties.Notas.rich_text[0].text.content).toContain('QA: identificador reservado');
+    expect(res.payload).toMatchObject({ result: { qualificationBand: 'high' } });
+  });
+
+  it('does not accept arbitrary QA flags or clear a manually classified record on retry', async () => {
+    fetchMock.mockResolvedValueOnce({ ok: true, json: async () => ({ results: [{ id: 'existing-page' }] }) });
+    const res = makeRes();
+    await handler(makeReq({ body: { ...validBody(), name: 'QA Consulting', isTest: true, 'Registro de prueba': false } }), res);
+    expect(res.statusCode).toBe(200);
+    const payload = JSON.parse(fetchMock.mock.calls[1][1].body);
+    expect(payload.properties['Registro de prueba']).toBeUndefined();
+  });
+
   it('limita a cinco solicitudes por IP y envía Retry-After', async () => {
     for (let i = 0; i < 5; i += 1) {
       const res = makeRes();

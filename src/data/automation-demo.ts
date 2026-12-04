@@ -1,5 +1,6 @@
+import { SALES_DEMO } from './automation-demo-sales';
 export type DemoMode = 'attention' | 'sales' | 'operations';
-export type DemoExample = 'standard' | 'exception';
+export type DemoExample = 'standard' | 'exception' | 'duplicate' | 'provider_failure';
 export const DEMO_MODES = {
   attention: {
     label: 'Atención', icon: '↗', title: 'Una consulta. Un siguiente paso claro.',
@@ -13,13 +14,8 @@ export const DEMO_MODES = {
   },
   sales: {
     label: 'Ventas', icon: '↗', title: 'Del interés a una oportunidad ordenada.',
-    description: 'Extrae lo importante, actualiza el CRM y prepara un seguimiento con contexto.',
     href: '/servicios/automatizacion-ventas/', service: 'sales_automation', cluster: 'sales',
-    steps: ['Solicitud recibida', 'Datos extraídos', 'CRM actualizado', 'Seguimiento preparado'],
-    examples: {
-      standard: { label: 'Solicitud de presupuesto', inputLabel: 'Solicitud de ejemplo', input: 'Somos un estudio de 8 personas. Queremos conectar formularios y CRM. Tenemos 2.000 € de presupuesto y nos gustaría empezar este mes.', reference: 'OP-013', category: 'Solicitud cualificada', result: 'Oportunidad registrada en el CRM de ejemplo. Se prepara una llamada para revisar el alcance y confirmar la viabilidad; todavía no hay una propuesta aprobada.', fields: [['Equipo', '8 personas'], ['Presupuesto declarado', '2.000 €'], ['Interés', 'Formularios + CRM']], status: 'Seguimiento pendiente de aprobación', handoff: 'Una persona revisa el encaje antes de contactar.' },
-      exception: { label: 'Alcance por definir', inputLabel: 'Solicitud incompleta', input: 'Queremos automatizar todo el negocio. ¿Cuánto cuesta?', reference: 'OP-014', category: 'Falta contexto', result: 'Se prepara una lista de preguntas sobre proceso, herramientas, frecuencia y responsable. No se calcula un presupuesto con datos insuficientes.', fields: [['Proceso', 'Por concretar'], ['Presupuesto', 'No indicado'], ['Siguiente paso', 'Revisión de alcance']], status: 'Revisión comercial necesaria', handoff: 'El equipo aclara el alcance antes de proponer una solución.' },
-    },
+    ...SALES_DEMO.es,
   },
   operations: {
     label: 'Operaciones', icon: '▤', title: 'Datos en su sitio. Excepciones a la vista.',
