@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:44:30.247Z",
+  "candidates": [
+    {
+      "titulo": "LinkedIn still has a ton of AI posts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "fecha": "2026-12-03T17:30:05.000Z",
+      "resumen": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on its platform, which it defines as \"low-effort, AI-generated content that m",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "linkedin-still-has-a-ton-of-ai-posts",
+      "signals": {
+        "hn": 6,
+        "reddit": 0,
+        "social": 0.2559935737386376,
+        "relevance": 0.3333333333333333,
+        "freshness": 0.6599903780864198,
+        "authority": 0.9
+      },
+      "score": 0.4042
+    },
+    {
+      "titulo": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "fecha": "2026-12-03T18:00:00.000Z",
+      "resumen": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer Ustwo Games) and Plai have already used Pillowfor",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "google-has-a-new-game-making-tool-for-co-creation-with-ai",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.673840686728395,
+        "authority": 0.9
+      },
+      "score": 0.3911
+    },
+    {
+      "titulo": "My AI shopping agent failed me on Black Friday",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "fecha": "2026-12-03T17:42:52.000Z",
+      "resumen": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves the spending. This past Black Friday and Cyber ",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "my-ai-shopping-agent-failed-me-on-black-friday",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.6659085879629629,
+        "authority": 0.9
+      },
+      "score": 0.3899
+    },
+    {
+      "titulo": "The head of Zocdoc is preparing for a world without websites",
+      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+      "fecha": "2026-12-03T15:00:00.000Z",
+      "resumen": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics.\nI’ve referenced that conversation a lot as agents start to do more things — Oliver’s attitude toward AI-powered comp",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "the-head-of-zocdoc-is-preparing-for-a-world-without-websites",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.5905073533950618,
+        "authority": 0.9
+      },
+      "score": 0.3786
+    }
+  ]
+}
