@@ -1,4 +1,7 @@
 ---
 import ServicePage from "../../components/english/ServicePage.astro";
+import SalesFollowUpOffer from "../../components/shared/SalesFollowUpOffer.astro";
 ---
-<ServicePage kind="sales"/>
+<ServicePage kind="sales" offerHeadline="Cada consulta, con responsable y próximo paso." offerDescription="Para equipos que reciben consultas pero pierden el hilo del seguimiento. Empezamos con un formulario o buzón y un CRM: asignamos responsable, preparamos un borrador y tu equipo lo aprueba.">
+  <SalesFollowUpOffer slot="offer" />
+</ServicePage>

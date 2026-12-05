@@ -2,7 +2,7 @@
 titulo: "Cuánto cuesta automatizar un negocio: rangos y variables"
 descripcion: "Rangos orientativos y método para presupuestar una automatización, desde un taller inicial hasta integraciones con varios sistemas."
 fecha: 2026-08-05
-actualizado: 2026-10-18
+actualizado: 2026-12-04
 tema: Coste y retorno
 respuesta: "Como referencia de AgentesVA, un taller estratégico parte de 300 €, una implementación sencilla de 1.500 €, una automatización con varias integraciones de 3.000 € y el soporte de 300 €/mes. El coste real depende del proceso, sistemas, excepciones, datos y nivel de fiabilidad; debe compararse con tiempo ahorrado, errores evitados e ingresos recuperados."
 puntosClave:
@@ -100,3 +100,13 @@ Si contratas soporte aparte, inclúyelo y vuelve a calcular. Si esas horas no se
 Acota una primera versión a un equipo, un disparador y un resultado. Reutiliza los sistemas actuales si son adecuados. Define métricas y un periodo de observación. Documenta quién aprueba cambios y quién recibe alertas.
 
 Recortar pruebas o monitorización puede abaratar la entrega, pero aumenta el coste de una incidencia. Es preferible reducir funciones y conservar controles básicos. Cuando el piloto demuestra valor, ampliar el flujo es una decisión basada en datos y no en expectativas.
+
+## Qué pedir en un presupuesto de seguimiento comercial
+
+Para conectar una fuente de consultas con un CRM, pide que la propuesta delimite el registro que se crea, la regla de asignación, el próximo paso y quién aprueba la respuesta. Aclara si incluye limpiar contactos antiguos, cambiar el CRM, añadir otros canales o enviar mensajes automáticamente: son trabajos distintos.
+
+La referencia de implementación acotada de AgentesVA parte de 1.500 €, sujeta a viabilidad y alcance. El soporte desde 300 €/mes se acuerda aparte; los impuestos y costes de terceros se detallan en la propuesta. No conviertas estos puntos de partida en una tarifa cerrada para cualquier combinación de herramientas.
+
+Pide también volumen incluido, coste de reintentos, avisos de fallo, horario de soporte y responsable de las excepciones. El criterio de entrega debe comprobar que un duplicado no crea otra oportunidad y que un fallo del CRM no muestra una confirmación de éxito.
+
+[Revisa qué incluye el primer flujo de seguimiento](/servicios/automatizacion-ventas/). Si todavía no sabes dónde se pierde tiempo, usa primero el [diagnóstico de automatización](/diagnostico-automatizacion-ia/?service=sales_automation&placement=guide_cost_followup).

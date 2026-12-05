@@ -1,0 +1,17 @@
+{
+  "retrievedAt": "2026-12-04",
+  "complete": true,
+  "scope": "EJEMPLO FICTICIO: AgentesVA; no representa registros ni resultados reales",
+  "records": [
+    {
+      "id": "example-qa-1",
+      "agency": "AgentesVA",
+      "review": "test"
+    },
+    {
+      "id": "example-pending-1",
+      "agency": "AgentesVA",
+      "review": "pending"
+    }
+  ]
+}

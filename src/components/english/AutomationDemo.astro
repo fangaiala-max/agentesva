@@ -18,12 +18,18 @@ const example = mode.examples.standard;
         <div class="demo-controls"><div class="demo-actions"><button class="agency-button primary" data-demo-run type="button" disabled>Run the demo <span aria-hidden="true">↗</span></button><button class="reset-button" data-demo-reset type="button" disabled>Reset</button></div><p data-demo-status role="status" aria-live="polite" aria-atomic="true">Example result. Enable JavaScript to run the simulation.</p></div>
 
           <article class="demo-output"><div class="panel-label"><span>Result</span><span data-demo-reference>{example.reference}</span></div><span class="output-state" data-demo-result-state>{example.status}</span><dl data-demo-fields>{example.fields.map(([key, value]) => <div><dt>{key}</dt><dd>{value}</dd></div>)}</dl><p class="result-copy" data-demo-result>{example.result}</p><div class="approval-note"><span aria-hidden="true">◎</span><p data-demo-handoff>{example.handoff}</p></div></article>
-          <details class="demo-workflow"><summary>See the workflow steps</summary><ol data-demo-steps>{mode.steps.map((step, i) => <li data-step-state="done"><span class="step-node">{String(i + 1).padStart(2, '0')}</span><div><strong>{step}</strong><small data-step-status>Completed in this example</small></div></li>)}</ol></details>
+          <details class="demo-workflow"><summary>See the workflow steps</summary><ol data-demo-steps>{mode.steps.map((step, i) => <li data-step-state={i === mode.steps.length - 1 ? 'review' : 'done'}><span class="step-node">{String(i + 1).padStart(2, '0')}</span><div><strong>{step}</strong><small data-step-status>{i === mode.steps.length - 1 ? 'Awaiting human review' : 'Completed in this example'}</small></div></li>)}</ol></details>
         </div>
 
-        <div class="demo-bottom"><p>An illustrative prototype using sample data. No live AI calls, customer systems, or messages sent.</p><div class="demo-bottom-actions"><a class="agency-button primary" data-demo-assessment href={`/assessment/?placement=demo_assessment&service=${mode.service}`} data-track-event="service_cta_click" data-track-page-type="home" data-track-content-slug="home" data-track-service={mode.service} data-track-cluster={mode.cluster} data-track-placement="demo_assessment">Could this fit my process? ↗</a><a data-demo-service href={mode.href} data-track-event="service_cta_click" data-track-page-type="home" data-track-content-slug="home" data-track-service={mode.service} data-track-cluster={mode.cluster} data-track-placement="demo_service">Explore this service ↗</a></div></div>
+        <div class="demo-bottom"><p>An illustrative prototype using sample data. Deterministic simulation: replaying a case shows the same result. No CRM connection, live AI calls, customer systems, or messages sent.</p><div class="demo-bottom-actions"><a class="agency-button primary" data-demo-assessment href={`/assessment/?placement=demo_assessment&service=${mode.service}`} data-track-event="service_cta_click" data-track-page-type="home" data-track-content-slug="home" data-track-service={mode.service} data-track-cluster={mode.cluster} data-track-placement="demo_assessment">Could this fit my process? ↗</a><a data-demo-service href={mode.href} data-track-event="service_cta_click" data-track-page-type="home" data-track-content-slug="home" data-track-service={mode.service} data-track-cluster={mode.cluster} data-track-placement="demo_service">Explore this service ↗</a></div></div>
       </div>
     </div>
     <noscript><p class="demo-noscript">The complete support example is available above. Enable JavaScript to try other cases, or explore our <a href="/services/">automation services</a>.</p></noscript>
   </div>
 </section>
+
+<style is:global>
+  [data-demo-steps] li[data-step-state="blocked"] .step-node { border-color: #9c3d10; color: #9c3d10; background: #fff1e7; }
+  [data-demo-steps] li[data-step-state="blocked"] strong { color: #9c3d10; }
+  [data-demo-root][data-state="blocked"] .output-state { background: #fff1e7; color: #9c3d10; }
+</style>

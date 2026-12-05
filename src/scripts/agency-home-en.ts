@@ -1,3 +1,4 @@
+import type { DemoSample } from '../data/automation-demo-sales';
 import { trackGrowthEvent } from './track';
 import {setupDiagnosticBanner} from './diagnostic-banner';
 export {setupDiagnosticBanner} from './diagnostic-banner';
@@ -7,8 +8,9 @@ type Cleanup = () => void;
 let activeCleanup: Cleanup = () => {};
 
 // One pausable clock per sequence. No requests, credentials or external effects.
-export function createSequence(host: HTMLElement, count: number, render: (step: number, finished: boolean) => void, delay = 750) {
+export function createSequence(host: HTMLElement, count: number | (() => number), render: (step: number, finished: boolean) => void, delay = 750) {
   let timer: ReturnType<typeof setTimeout> | undefined;
+  const total = () => typeof count === 'number' ? count : count();
   let step = 0;
   let playing = false;
   let visible = host.getBoundingClientRect().bottom > 0 && host.getBoundingClientRect().top < window.innerHeight;
@@ -21,12 +23,12 @@ export function createSequence(host: HTMLElement, count: number, render: (step: 
     timer = setTimeout(() => {
       timer = undefined;
       step++;
-      playing = step < count;
-      render(Math.min(step, count - 1), !playing);
+      playing = step < total();
+      render(Math.min(step, total() - 1), !playing);
       schedule();
     }, delay);
   };
-  const finish = () => { clear(); playing = false; render(count - 1, true); };
+  const finish = () => { clear(); playing = false; render(total() - 1, true); };
   const onMedia = () => { if (media.matches && playing) finish(); };
   const observer = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; schedule(); });
   observer.observe(host);
@@ -50,30 +52,43 @@ export function setupAutomationDemo(root: HTMLElement): Cleanup {
   let mode: DemoMode = 'attention';
   let example: DemoExample = 'standard';
   const controller = new AbortController();
-  const sample = () => DEMO_MODES[mode].examples[example];
+  const sample = (): DemoSample => {
+    const examples = DEMO_MODES[mode].examples;
+    return (examples as unknown as Record<string, DemoSample>)[example] ?? examples.standard;
+  };
+  const stepCount = () => {
+    const stop = sample().stepStates?.indexOf('blocked') ?? -1;
+    return stop >= 0 ? stop + 1 : DEMO_MODES[mode].steps.length;
+  };
+  const paintFields = () => {
+    $('[data-demo-fields]').replaceChildren(...sample().fields.map(([key, value]) => { const row = document.createElement('div'); const dt = document.createElement('dt'); const dd = document.createElement('dd'); dt.textContent = key; dd.textContent = value; row.append(dt, dd); return row; }));
+  };
   const text = (selector: string, content: string) => { $(selector).textContent = content; };
   const paintSteps = (current: number, finished: boolean) => {
     root.querySelectorAll<HTMLElement>('[data-demo-steps] li').forEach((item, i) => {
-      item.dataset.stepState = finished ? (example === 'exception' && i === 3 ? 'review' : 'done') : i < current ? 'done' : i === current ? 'active' : 'waiting';
+      const outcome = sample().stepStates?.[i] ?? (i === DEMO_MODES[mode].steps.length - 1 ? 'review' : 'done');
+      item.dataset.stepState = finished ? outcome : i < current ? outcome : i === current ? 'active' : 'waiting';
       const label = item.querySelector<HTMLElement>('[data-step-status]')!;
-      label.textContent = finished && i === 3 ? sample().status : item.dataset.stepState === 'done' ? 'Complete' : item.dataset.stepState === 'active' ? 'In progress…' : 'Waiting';
+      label.textContent = finished && sample().stepLabels ? sample().stepLabels![i] : finished && i === DEMO_MODES[mode].steps.length - 1 ? sample().status : item.dataset.stepState === 'done' ? 'Complete' : item.dataset.stepState === 'active' ? 'In progress…' : 'Waiting';
     });
   };
   let running = false;
-  const demoParams = () => ({ page_type: 'home', placement: 'demo', cluster: DEMO_MODES[mode].cluster, service: DEMO_MODES[mode].service, demo_case: example });
-  const sequence = createSequence(root, 4, (step, finished) => {
-    root.dataset.state = finished ? 'complete' : 'running';
+  // Analytics records completion of viewing a scenario, not a successful CRM write.
+  const demoParams = () => ({ page_type: 'home', placement: 'demo', cluster: DEMO_MODES[mode].cluster, service: DEMO_MODES[mode].service, demo_case: example === 'standard' ? 'standard' : 'exception' });
+  const sequence = createSequence(root, stepCount, (step, finished) => {
+    root.dataset.state = finished ? (sample().stepStates?.includes('blocked') ? 'blocked' : 'complete') : 'running';
+    if (finished) paintFields(); else $('[data-demo-fields]').replaceChildren();
     paintSteps(step, finished);
     run.disabled = !finished;
     run.textContent = finished ? 'Replay demo ↻' : 'Running…';
-    text('[data-demo-result-state]', finished ? sample().status : `Step ${step + 1} of 4`);
+    text('[data-demo-result-state]', finished ? sample().status : `Step ${step + 1} of ${DEMO_MODES[mode].steps.length}`);
     text('[data-demo-result]', finished ? sample().result : 'The example is moving through the workflow. The result will appear here.');
-    status.textContent = finished ? `Demo complete. ${sample().status}. ${sample().handoff}` : `Step ${step + 1} of 4: ${DEMO_MODES[mode].steps[step]}.`;
+    status.textContent = finished ? `Demo complete. ${sample().status}. ${sample().handoff}` : `Step ${step + 1} of ${DEMO_MODES[mode].steps.length}: ${DEMO_MODES[mode].steps[step]}.`;
     if (finished && running) {
       running = false;
       trackGrowthEvent('demo_completed', demoParams());
     }
-  });
+  }, 600);
   const render = () => {
     running = false;
     const content = DEMO_MODES[mode];
@@ -82,7 +97,7 @@ export function setupAutomationDemo(root: HTMLElement): Cleanup {
     root.dataset.state = 'idle';
     panel.setAttribute('aria-labelledby', `mode-${mode}`);
     tabs.forEach(tab => { const selected = tab.dataset.demoMode === mode; tab.setAttribute('aria-selected', String(selected)); tab.tabIndex = selected ? 0 : -1; });
-    select.replaceChildren(...(['standard', 'exception'] as const).map(key => { const option = document.createElement('option'); option.value = key; option.textContent = content.examples[key].label; return option; }));
+    select.replaceChildren(...Object.keys(content.examples).map(key => { const option = document.createElement('option'); option.value = key; option.textContent = (content.examples as unknown as Record<string, DemoSample>)[key].label; return option; }));
     select.value = example;
     text('[data-demo-title]', content.title); text('[data-demo-description]', content.description);
     text('[data-demo-input-label]', data.inputLabel); text('[data-demo-input]', data.input); text('[data-demo-reference]', data.reference);
@@ -93,7 +108,7 @@ export function setupAutomationDemo(root: HTMLElement): Cleanup {
       const div = document.createElement('div'); const strong = document.createElement('strong'); strong.textContent = name;
       const small = document.createElement('small'); small.dataset.stepStatus = ''; small.textContent = 'Waiting'; div.append(strong, small); li.append(node, div); return li;
     }));
-    $('[data-demo-fields]').replaceChildren(...data.fields.map(([key, value]) => { const row = document.createElement('div'); const dt = document.createElement('dt'); const dd = document.createElement('dd'); dt.textContent = key; dd.textContent = value; row.append(dt, dd); return row; }));
+    $('[data-demo-fields]').replaceChildren();
     text('[data-demo-result-state]', 'Ready to run'); text('[data-demo-result]', 'Run the example to see the result and the next step.'); text('[data-demo-handoff]', data.handoff);
     const link = $<HTMLAnchorElement>('[data-demo-service]'); link.href = content.href; link.dataset.trackService = content.service; link.dataset.trackCluster = content.cluster;
     const assessment = root.querySelector<HTMLAnchorElement>('[data-demo-assessment]');
@@ -123,7 +138,7 @@ export function setupAutomationDemo(root: HTMLElement): Cleanup {
     }, { signal: controller.signal });
   });
   select.disabled = false; reset.disabled = false;
-  select.addEventListener('change', () => { sequence.cancel(); example = select.value === 'exception' ? 'exception' : 'standard'; render(); }, { signal: controller.signal });
+  select.addEventListener('change', () => { sequence.cancel(); example = Object.hasOwn(DEMO_MODES[mode].examples, select.value) ? select.value as DemoExample : 'standard'; render(); }, { signal: controller.signal });
   run.addEventListener('click', () => { if (!run.disabled) { running = true; trackGrowthEvent('demo_started', demoParams()); sequence.start(); } }, { signal: controller.signal });
   reset.addEventListener('click', () => { sequence.cancel(); render(); }, { signal: controller.signal });
   render();
