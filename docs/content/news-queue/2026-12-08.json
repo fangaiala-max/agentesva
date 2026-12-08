@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T16:15:26.636Z",
+  "candidates": [
+    {
+      "titulo": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "fecha": "2026-12-07T18:26:12.000Z",
+      "resumen": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents:\nMoving forward, we, the companies building ",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "nvidia-microsoft-and-openai-team-up-to-connect-ai-agents",
+      "signals": {
+        "hn": 8,
+        "reddit": 0,
+        "social": 0.2890551612219778,
+        "relevance": 0.3333333333333333,
+        "freshness": 0.3938685493827161,
+        "authority": 0.9
+      },
+      "score": 0.3792
+    }
+  ]
+}
