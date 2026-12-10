@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T20:36:26.116Z",
+  "candidates": [
+    {
+      "titulo": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "fecha": "2026-12-10T19:29:32.000Z",
+      "resumen": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google.\nHere's how Google describes the new Transcribe models:\nGemini Transcribe Live 1: Built for real-time strea",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "google-s-new-gemini-transcription-models-are-built-right-int",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 1,
+        "freshness": 0.9690268827160494,
+        "authority": 0.9
+      },
+      "score": 0.5354
+    },
+    {
+      "titulo": "I wore Google’s trendy new AI glasses for a week",
+      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "fecha": "2026-12-10T14:00:00.000Z",
+      "resumen": "A stranger AND a coworker said I looked like a bad bitch in the Gentle Monsters.\t\n\nEarlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top pick, a La Colom",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "i-wore-google-s-trendy-new-ai-glasses-for-a-week",
+      "signals": {
+        "hn": 2,
+        "reddit": 0,
+        "social": 0.1445275806109889,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.8164651543209877,
+        "authority": 0.9
+      },
+      "score": 0.4775
+    },
+    {
+      "titulo": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "fecha": "2026-12-09T23:19:04.000Z",
+      "resumen": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\"\nThe news arrives a",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "openai-says-chatgpt-has-new-interventions-for-conversations-",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.40862564814814817,
+        "authority": 0.9
+      },
+      "score": 0.3513
+    }
+  ]
+}
