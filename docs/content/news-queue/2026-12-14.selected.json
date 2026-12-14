@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-14",
+  "count": 4,
+  "selected": [
+    {
+      "titulo": "Apple is delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "fecha": "2026-12-14T18:16:12.000Z",
+      "resumen": "Siri Recap and Live Rewind will remain in developer and public betas. | Photo: Amelia Holowaty Krales / The Verge\t\n\nApple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices.\n\"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from cu",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "apple-is-delaying-siri-recap-and-live-rewind",
+      "signals": {
+        "hn": 22,
+        "reddit": 0,
+        "social": 0.41248891690204886,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.8965698070987654,
+        "authority": 0.9
+      },
+      "score": 0.6101,
+      "tema": "Código"
+    },
+    {
+      "titulo": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "fecha": "2026-12-14T19:00:00.000Z",
+      "resumen": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilitie",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "openai-claims-chatgpt-will-use-your-computer-faster-than-you",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 1,
+        "freshness": 0.9168475848765432,
+        "authority": 0.9
+      },
+      "score": 0.5275,
+      "tema": "Asistentes"
+    },
+    {
+      "titulo": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "fecha": "2026-12-14T17:37:01.000Z",
+      "resumen": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind the likes of Google, Microsoft, and OpenAI. But in an interview on the OMR Podcast, Ternus d",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "apple-ceo-john-ternus-says-he-uses-ai-many-times-a-day-and-n",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.878429375,
+        "authority": 0.9
+      },
+      "score": 0.4218,
+      "tema": "Actualidad"
+    },
+    {
+      "titulo": "Apple’s iOS 27.3 update expands Siri AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "fecha": "2026-12-14T18:32:19.000Z",
+      "resumen": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year, in line with the i",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "apple-s-ios-27-3-update-expands-siri-ai",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.9040312268518519,
+        "authority": 0.9
+      },
+      "score": 0.4256,
+      "tema": "Código"
+    }
+  ]
+}
