@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T00:56:01.384Z",
+  "candidates": [
+    {
+      "titulo": "Muse AI now has a Windows app",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "fecha": "2026-12-15T18:46:25.000Z",
+      "resumen": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. (That Mac launch arrived a little over a week after it released Muse itself.)\nThis new app is a full Windo",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "muse-ai-now-has-a-windows-app",
+      "signals": {
+        "hn": 209,
+        "reddit": 0,
+        "social": 0.7034369837773211,
+        "relevance": 1,
+        "freshness": 0.8288859259259259,
+        "authority": 0.9
+      },
+      "score": 0.8309
+    },
+    {
+      "titulo": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "fecha": "2026-12-15T16:30:00.000Z",
+      "resumen": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about.\nJoe, who led Windows Phone and Windows 10 user ex",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "former-microsoft-exec-joe-belfiore-is-back-with-a-new-ai-app",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 1,
+        "freshness": 0.7657300617283951,
+        "authority": 0.9
+      },
+      "score": 0.5049
+    },
+    {
+      "titulo": "Public’s new trading platform is built around AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "fecha": "2026-12-15T16:03:16.000Z",
+      "resumen": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools.\nIn an example shared by Public, traders could ask its AI assistant to \"create a live options heatmap for Tesla, flagging",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "public-s-new-trading-platform-is-built-around-ai",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 1,
+        "freshness": 0.7533535185185185,
+        "authority": 0.9
+      },
+      "score": 0.503
+    },
+    {
+      "titulo": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "fecha": "2026-12-15T21:45:14.000Z",
+      "resumen": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and sta",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "gemini-s-computer-use-is-now-free-on-mac",
+      "signals": {
+        "hn": 1,
+        "reddit": 0,
+        "social": 0.09118675081917017,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.9116714197530864,
+        "authority": 0.9
+      },
+      "score": 0.4678
+    },
+    {
+      "titulo": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "fecha": "2026-12-15T19:00:00.000Z",
+      "resumen": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems.\nThe organization evaluated 13 AI models as agents and 27 as monitors. It asked the",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "ai-is-getting-smarter-and-better-at-hiding-what-it-s-up-to",
+      "signals": {
+        "hn": 1,
+        "reddit": 0,
+        "social": 0.09118675081917017,
+        "relevance": 0.3333333333333333,
+        "freshness": 0.8351745061728395,
+        "authority": 0.9
+      },
+      "score": 0.3563
+    }
+  ]
+}
