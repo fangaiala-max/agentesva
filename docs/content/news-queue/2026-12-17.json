@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T11:27:54.895Z",
+  "candidates": [
+    {
+      "titulo": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "fecha": "2026-12-17T09:40:09.000Z",
+      "resumen": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "fuente": {
+        "nombre": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/feed/"
+      },
+      "slugSugerido": "these-10-charts-show-what-changed-in-ai-in-2026",
+      "signals": {
+        "hn": 11,
+        "reddit": 0,
+        "social": 0.3269010822493293,
+        "relevance": 0.3333333333333333,
+        "freshness": 0.9501088348765432,
+        "authority": 0.95
+      },
+      "score": 0.4846
+    },
+    {
+      "titulo": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "fecha": "2026-12-16T13:00:00.000Z",
+      "resumen": "Skydive is a good listener.\t\n\nI'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner.\nSkydive is part of ChatGPT's desktop app, and it's available only for MacOS right now. You need a Pr",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "chatgpt-s-skydive-is-a-wild-vision-of-the-ai-computer-future",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 1,
+        "freshness": 0.37596531635802466,
+        "authority": 0.9
+      },
+      "score": 0.4464
+    },
+    {
+      "titulo": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "fecha": "2026-12-16T16:33:19.000Z",
+      "resumen": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms, frames the next year as one of streamlini",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "openai-thinks-ai-agents-need-to-get-simpler",
+      "signals": {
+        "hn": 5,
+        "reddit": 0,
+        "social": 0.23571433143015907,
+        "relevance": 0.3333333333333333,
+        "freshness": 0.47472303240740743,
+        "authority": 0.9
+      },
+      "score": 0.3673
+    },
+    {
+      "titulo": "Photoshop and Lightroom will let you disable generative AI",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "fecha": "2026-12-16T15:45:27.000Z",
+      "resumen": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency around how the technology is used in their wor",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "photoshop-and-lightroom-will-let-you-disable-generative-ai",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.452562538580247,
+        "authority": 0.9
+      },
+      "score": 0.3579
+    },
+    {
+      "titulo": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "fecha": "2026-12-16T13:30:00.000Z",
+      "resumen": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+      "fuente": {
+        "nombre": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/feed/"
+      },
+      "slugSugerido": "modernizing-enterprise-infrastructure-for-ai",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.3898542052469136,
+        "authority": 0.95
+      },
+      "score": 0.3535
+    },
+    {
+      "titulo": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "fecha": "2026-12-16T14:00:00.000Z",
+      "resumen": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
+      "fuente": {
+        "nombre": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/feed/"
+      },
+      "slugSugerido": "bots-have-taken-over-the-internet-the-data-confirms-it",
+      "signals": {
+        "hn": 4,
+        "reddit": 0,
+        "social": 0.21172907860852444,
+        "relevance": 0.3333333333333333,
+        "freshness": 0.40374309413580245,
+        "authority": 0.95
+      },
+      "score": 0.3508
+    }
+  ]
+}
