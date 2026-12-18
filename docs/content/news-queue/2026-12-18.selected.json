@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-18",
+  "count": 3,
+  "selected": [
+    {
+      "titulo": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "fecha": "2026-12-17T18:12:25.000Z",
+      "resumen": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "you-can-use-claude-to-dictate-text-in-other-apps-and-website",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 1,
+        "freshness": 0.5347531404320989,
+        "authority": 0.9
+      },
+      "score": 0.4702,
+      "tema": "Asistentes"
+    },
+    {
+      "titulo": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "fecha": "2026-12-17T18:53:08.000Z",
+      "resumen": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe.\nJust days after the release of GPT-6.3 Astra, people have claimed to ask the",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "people-are-going-viral-turning-gpt-6-3-astra-into-a-surveill",
+      "signals": {
+        "hn": 4,
+        "reddit": 0,
+        "social": 0.21172907860852444,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.553603449074074,
+        "authority": 0.9
+      },
+      "score": 0.4683,
+      "tema": "Vídeo"
+    },
+    {
+      "titulo": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "fecha": "2026-12-17T09:40:09.000Z",
+      "resumen": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "fuente": {
+        "nombre": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/feed/"
+      },
+      "slugSugerido": "these-10-charts-show-what-changed-in-ai-in-2026",
+      "signals": {
+        "hn": 11,
+        "reddit": 0,
+        "social": 0.3269010822493293,
+        "relevance": 0.3333333333333333,
+        "freshness": 0.2975926466049382,
+        "authority": 0.95
+      },
+      "score": 0.3867,
+      "tema": "Actualidad"
+    }
+  ]
+}
