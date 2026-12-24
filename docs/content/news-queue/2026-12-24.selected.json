@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-24",
+  "count": 3,
+  "selected": [
+    {
+      "titulo": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "fecha": "2026-12-24T12:00:00.000Z",
+      "resumen": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?\nWhy not just blast the data centers where no one is living? Put them in orbit. Problem solved.\nThat's what SpaceX plans to do, having recently received approval from the Federal Communications Commission to launch up to 1 million dat",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "the-night-sky-is-not-your-server-farm",
+      "signals": {
+        "hn": 188,
+        "reddit": 0,
+        "social": 0.6895763155716044,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.9957697145061728,
+        "authority": 0.9
+      },
+      "score": 0.7497,
+      "tema": "Actualidad"
+    },
+    {
+      "titulo": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "fecha": "2026-12-23T15:13:22.000Z",
+      "resumen": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards in potentially risky fields like biology a",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "claude-is-refusing-to-do-a-ton-of-math-now",
+      "signals": {
+        "hn": 7,
+        "reddit": 0,
+        "social": 0.27356025245751053,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.4186246527777777,
+        "authority": 0.9
+      },
+      "score": 0.4759,
+      "tema": "Asistentes"
+    },
+    {
+      "titulo": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "fecha": "2026-12-24T10:50:37.000Z",
+      "resumen": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by ",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "openai-resumes-testing-model-that-wrote-poetry-and-held-a-we",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.963647800925926,
+        "authority": 0.9
+      },
+      "score": 0.4345,
+      "tema": "Automatización"
+    }
+  ]
+}
