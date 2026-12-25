@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T11:57:42.471Z",
+  "candidates": [
+    {
+      "titulo": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "fecha": "2026-12-24T12:00:00.000Z",
+      "resumen": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?\nWhy not just blast the data centers where no one is living? Put them in orbit. Problem solved.\nThat's what SpaceX plans to do, having recently received approval from the Federal Communications Commission to launch up to 1 million dat",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "the-night-sky-is-not-your-server-farm",
+      "signals": {
+        "hn": 3,
+        "reddit": 0,
+        "social": 0.18237350163834035,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.33439451388888886,
+        "authority": 0.9
+      },
+      "score": 0.4222
+    },
+    {
+      "titulo": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "fecha": "2026-12-24T18:00:00.000Z",
+      "resumen": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September.\nWhen the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in our review, calling ",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "rabbit-r1-gets-a-rebirth-with-os3-software-overhaul",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 0.6666666666666666,
+        "freshness": 0.5010611805555556,
+        "authority": 0.9
+      },
+      "score": 0.3652
+    }
+  ]
+}
