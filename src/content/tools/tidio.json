@@ -8,11 +8,11 @@
   "tagline": "Chat en vivo + bot de IA para atender y vender.",
   "ideal": "Tiendas online",
   "url": "https://tidio.com",
-  "long": "Tidio combina chat en vivo con un bot de IA (Lyro) que responde dudas de clientes en tu web, WhatsApp e Instagram.",
+  "long": "Tidio combina chat en vivo y Lyro. Su integración de WhatsApp permite probar respuestas entrantes en Free con límites; la cuota inicial de IA y la de conversaciones humanas son distintas.",
   "features": [
-    "Bot de IA que responde solo",
+    "Respuestas asistidas por IA",
     "Chat en vivo unificado",
-    "Recupera carritos abandonados"
+    "Integración con WhatsApp con límites según plan"
   ],
   "steps": [
     "Crea una cuenta en tidio.com",

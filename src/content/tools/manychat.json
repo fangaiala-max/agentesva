@@ -5,14 +5,14 @@
   "price": "Freemium",
   "rating": "4.6",
   "color": "#2BC3A8",
-  "tagline": "Bots de WhatsApp e Instagram que venden por ti.",
+  "tagline": "Diseña conversaciones y capta contactos en redes.",
   "ideal": "Tiendas y servicios locales",
   "url": "https://manychat.com",
-  "long": "ManyChat automatiza la conversación con tus clientes en WhatsApp e Instagram: responde, capta datos y agenda sin que tengas que estar pendiente.",
+  "long": "ManyChat automatiza conversaciones y captación en redes. WhatsApp exige un plan compatible; Free excluye ese canal. Comprueba el plan y la configuración antes de conectar tu número.",
   "features": [
-    "Responde mensajes 24/7",
-    "Capta clientes desde Instagram",
-    "Envía campañas por WhatsApp"
+    "Automatización de mensajes",
+    "Captación desde Instagram",
+    "WhatsApp en planes compatibles"
   ],
   "steps": [
     "Conecta tu cuenta en manychat.com",

@@ -138,7 +138,7 @@
       "Choose tools around your support channels.",
       "Provide a clear handover to a person."
     ],
-    "body": "The original review covers tools such as Tidio, ManyChat, Chatfuel, Landbot, and Wati for different support and messaging workflows. Start with questions that have a verifiable answer: opening hours, coverage, or an order status retrieved from an authorized system. Define when the assistant should stop and ask for help. A useful support system resolves or routes the request and records the outcome. It should not merely generate more conversation."
+    "body": "Start with a question that has a verifiable answer, such as an order status retrieved from an authorized system. Tidio supports incoming WhatsApp on Free with limits; Manychat Free excludes WhatsApp. Landbot’s free Sandbox is for web, and Chatfuel and Wati offer trials. The linked Spanish review includes provider sources checked on 28 December 2026. Test normal and exceptional requests before handing a workflow to your team."
   },
   "research/mejores-herramientas-ia-gratis": {
     "title": "Build a useful AI toolkit before paying",
@@ -178,7 +178,7 @@
       "Check official channel access, consent, and integration requirements.",
       "Start with a simple flow and a reliable human handover."
     ],
-    "body": "The original comparison covers ManyChat, Tidio, Landbot, Chatfuel, and Wati. Their capabilities and access conditions vary, so validate the specific channel setup before choosing. Map a first conversation from greeting to useful outcome: collect the necessary context, answer from an approved source, or route the request. Connect the result to the system where work actually happens. A conversation without ownership or a next action is still an unresolved process."
+    "body": "Manychat Free excludes WhatsApp. Tidio offers an incoming WhatsApp integration on Free with limits; Landbot’s free Sandbox is for web. Chatfuel and Wati offer trials and subscriptions with usage conditions. Check the linked Spanish comparison for provider sources reviewed on 28 December 2026. Before choosing, map one recurring conversation and check official access, permissions, messaging charges and who takes over exceptions."
   },
   "news/agentes-de-ia-que-hacen-el-trabajo-solos": {
     "title": "AI agents move from answers toward actions",

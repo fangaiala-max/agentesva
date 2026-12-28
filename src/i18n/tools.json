@@ -65,7 +65,7 @@
     ]
   },
   "chatfuel": {
-    "description": "Build conversational workflows for WhatsApp, Instagram, and Facebook to handle questions and collect customer information.",
+    "description": "Automate messaging workflows across WhatsApp and social channels. The seven-day trial precedes subscription and usage charges.",
     "features": [
       "Messaging bots",
       "AI-assisted responses",
@@ -338,7 +338,7 @@
     ]
   },
   "landbot": {
-    "description": "Design conversational assistants with a visual editor to guide visitors and collect lead information.",
+    "description": "Design visual conversation flows for lead capture. The free Sandbox is for web chat; a dedicated WhatsApp number requires an eligible paid plan.",
     "features": [
       "Visual chatbot builder",
       "Lead qualification",
@@ -364,7 +364,7 @@
     ]
   },
   "mailchimp": {
-    "description": "Create email campaigns with AI help for subject lines, copy, and sending recommendations.",
+    "description": "Manage email campaigns and marketing workflows. The free plan has contact and send limits; check which AI and automation features are included.",
     "features": [
       "Subject-line drafting",
       "Campaign automation",
@@ -390,11 +390,11 @@
     ]
   },
   "manychat": {
-    "description": "Design messaging conversations to answer common questions, capture information, and support sales follow-up.",
+    "description": "Build messaging flows and capture leads from social channels. WhatsApp requires an eligible paid plan; Free excludes this channel.",
     "features": [
       "Messaging automation",
       "Instagram lead capture",
-      "WhatsApp campaigns"
+      "WhatsApp on eligible plans"
     ],
     "steps": [
       "Connect an approved account",
@@ -546,7 +546,7 @@
     ]
   },
   "relevance-ai": {
-    "description": "Build AI agents and connect tools and data into workflows for tasks such as research and classification.",
+    "description": "Build agents that coordinate tools for recurring tasks. The provider retired its Free plan and separates Actions from model usage credits. Test costs, permissions and exception handling before deployment.",
     "features": [
       "No-code agents",
       "Connected tools and data",
@@ -624,7 +624,7 @@
     ]
   },
   "tidio": {
-    "description": "Combine live chat and AI-assisted answers in a shared customer conversation workflow.",
+    "description": "Combine live chat and AI-assisted answers. WhatsApp is available on Free with limits; the initial AI allowance and human conversation quota are separate.",
     "features": [
       "AI customer answers",
       "Live chat",

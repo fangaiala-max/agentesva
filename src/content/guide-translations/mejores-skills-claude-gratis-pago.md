@@ -3,7 +3,7 @@ titulo: "10 Claude skills and packs: free and paid options"
 seoTitulo: "Best Claude skills: free and paid options"
 descripcion: "Choose skills for documents, marketing, design and development, with free alternatives, two paid packs and the costs to check before buying."
 fecha: "2026-10-18"
-actualizado: "2026-10-18"
+actualizado: "2026-12-28"
 tema: "Tools, costs and useful decisions"
 visual: "claude"
 respuesta: "Start with the work you repeat, rather than downloading a huge library. For documents, check Claude's included capabilities first. For your own way of working, consider creating a skill. If you need marketing, design or development help, select a library that fits that discipline. A paid pack earns its place when its preparation and maintenance save work you were actually going to do."
@@ -286,6 +286,10 @@ The buying question is: **what specific work will I stop doing, and what will re
 6. Keep the skill if it reduces corrections or adds a useful capability; modify or remove it if it adds friction.
 
 For personal skills in Claude, the help documentation describes uploading a package through Customize → Skills, with code execution enabled. Teams may have their own policies. In Claude Code, follow the installation method documented by the selected repository; do not assume that a ZIP intended for the web includes every dependency of a technical plugin. [Using and installing skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+## When a skill is enough and when you need an integrated workflow
+
+If you prepare a follow-up draft for an enquiry, a skill can help maintain the format. If the task also requires recording each enquiry in a CRM, checking duplicates, assigning an owner and reminding the team about the next step, identify the systems involved and the permissions required. Check your CRM's native features first. For that workflow, read the [lead follow-up guide](/guides/automatizar-seguimiento-de-leads/) and the [scope of sales automation](/services/sales/).
 
 ## Frequently asked questions
 

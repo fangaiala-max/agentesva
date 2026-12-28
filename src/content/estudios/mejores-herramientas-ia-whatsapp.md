@@ -1,100 +1,77 @@
 ---
 titulo: "Las mejores herramientas de IA para automatizar WhatsApp en tu negocio"
-descripcion: "Comparativa de las mejores herramientas de IA para responder, vender y captar clientes por WhatsApp 24/7. Cuál elegir según tu negocio, en español."
+descripcion: "Compara Tidio, ManyChat, Landbot, Chatfuel y Wati: planes, WhatsApp Business, costes de uso y derivación humana para pymes."
 fecha: 2026-06-22
-actualizado: 2026-06-23
+actualizado: 2026-12-28
 tema: WhatsApp
 etiquetas: ["whatsapp", "automatización", "chatbots", "atención al cliente"]
 herramientas: ["manychat", "landbot", "tidio", "wati", "chatfuel"]
 destacado: true
 resumen:
-  - "Hay herramientas de IA que responden, captan y venden por WhatsApp 24/7 sin que estés pendiente del móvil."
-  - "Para empezar gratis y fácil, ManyChat o Tidio; para captar leads, Landbot; para comercio en redes, Chatfuel."
-  - "Wati trabaja sobre la API oficial de WhatsApp Business: la opción cuando varias personas atienden y haces campañas."
-  - "Clave a entender: 'API oficial' (Wati) permite campañas y equipo; las apps sencillas usan tu WhatsApp normal y son más limitadas."
-  - "Empieza con un flujo simple (saludo → cualifica → responde o deriva) y deja de perder mensajes fuera de horario."
-porQueImporta: "WhatsApp es donde de verdad te escriben tus clientes en España y LATAM, pero atenderlo a mano consume horas y, fuera de horario, se pierden ventas. Automatizarlo con IA te deja responder al instante a cualquier hora, captar al que pregunta y no dejar ningún mensaje sin contestar —que es justo donde se cae la venta."
+  - "Tidio permite probar soporte entrante por WhatsApp con límites; ManyChat Free excluye WhatsApp."
+  - "Landbot ofrece un sandbox web gratuito y cobra por conectar un número propio de WhatsApp."
+  - "Chatfuel y Wati publican pruebas y suscripciones con condiciones de uso."
+  - "Para implantar WhatsApp, comprueba la plataforma oficial, permisos, plantillas y derivación humana."
+porQueImporta: "La herramienta adecuada depende del tipo de conversación, el equipo que la atiende y el coste de operarla cuando el volumen aumenta."
 comparativa:
-  criterios: ["Plan gratis", "Canal fuerte", "Mejor para"]
+  criterios: ["Acceso inicial", "Canales según plan", "Mejor para"]
   filas:
-    - { herramienta: "manychat", celdas: ["Sí (limitado)", "WhatsApp + Instagram", "Vender en redes"], score: 88 }
-    - { herramienta: "tidio", celdas: ["Sí (hasta 50 conv.)", "Web + WhatsApp", "Tiendas online"], score: 85 }
-    - { herramienta: "wati", celdas: ["No (~49 $/mes)", "WhatsApp API oficial", "Equipos y campañas"], score: 83 }
-    - { herramienta: "landbot", celdas: ["Sí (web)", "Web + WhatsApp", "Captar leads"], score: 78 }
-    - { herramienta: "chatfuel", celdas: ["Sí (hasta 50 conv.)", "WhatsApp + IG + Facebook", "Comercio en redes"], score: 77 }
+    - { herramienta: "tidio", celdas: ["Gratis con límites", "Web, WhatsApp, Instagram", "Soporte entrante"] }
+    - { herramienta: "manychat", celdas: ["Gratis sin WhatsApp", "WhatsApp en plan compatible", "Captación desde redes"] }
+    - { herramienta: "landbot", celdas: ["Sandbox web gratis", "WhatsApp propio de pago", "Cualificar contactos"] }
+    - { herramienta: "chatfuel", celdas: ["Prueba de 7 días", "WhatsApp, Instagram, Facebook", "Mensajería y seguimiento"] }
+    - { herramienta: "wati", celdas: ["Suscripción y prueba", "WhatsApp Business Platform", "Bandeja de equipo"] }
 workflow:
-  titulo: "Cómo automatizar tu WhatsApp en 4 pasos"
+  titulo: "Cuatro pasos para elegir y probar el flujo"
   pasos:
-    - { titulo: "Define el objetivo", detalle: "¿Vender, captar leads o dar soporte? El flujo y la herramienta cambian según lo que persigas en WhatsApp." }
-    - { titulo: "Elige la herramienta", detalle: "Para empezar gratis, ManyChat o Tidio. Para campañas y equipo sobre la API oficial, Wati. Para captar en la web, Landbot." }
-    - { titulo: "Monta un flujo simple", detalle: "Saludo → pregunta para cualificar → respuesta automática o paso a una persona. Sin código, arrastrando bloques." }
-    - { titulo: "Conecta Instagram y mide", detalle: "Lleva las preguntas de Instagram a WhatsApp y revisa qué flujos convierten para mejorarlos." }
+    - { titulo: "Define la consulta", detalle: "Elige una pregunta frecuente o solicitud repetida, y determina cuándo termina correctamente." }
+    - { titulo: "Comprueba el canal", detalle: "Verifica número, plan, API, cargos, permisos y reglas para mensajes salientes." }
+    - { titulo: "Prueba un flujo con derivación", detalle: "Usa casos normales, ambiguos y excepciones. Asigna un responsable y conserva el contexto." }
+    - { titulo: "Mide antes de ampliar", detalle: "Registra consultas resueltas, derivaciones, tiempo de revisión y costes reales." }
 faq:
-  - q: "¿Cuál es la mejor herramienta de IA para WhatsApp si empiezo desde cero?"
-    a: "Para empezar sin equipo técnico, ManyChat o Tidio son lo más sencillo: tienen plan gratuito y montas el bot arrastrando bloques. Si necesitas la API oficial de WhatsApp Business a escala, Wati es la opción para equipos."
   - q: "¿Puedo automatizar WhatsApp gratis?"
-    a: "Sí. ManyChat (gratis limitado), Tidio y Chatfuel (hasta 50 conversaciones) y Landbot (chatbots web) tienen plan gratuito para empezar. Wati es de pago porque trabaja sobre la API oficial de WhatsApp Business."
-  - q: "¿Estas herramientas responden en español?"
-    a: "Sí, todas permiten crear flujos y respuestas en español, ideal para PyMEs de España y Latinoamérica."
-  - q: "¿Qué es la 'API oficial' de WhatsApp y cuándo la necesito?"
-    a: "Es la vía oficial de Meta para que un negocio gestione WhatsApp con varias personas, campañas y plantillas aprobadas (la usa Wati). La necesitas cuando tienes volumen o un equipo; para empezar, las apps sencillas sobre tu WhatsApp normal te valen."
-  - q: "¿Me pueden banear el WhatsApp por automatizarlo?"
-    a: "Con la API oficial (Wati) trabajas dentro de las reglas de Meta, sin riesgo. Las apps que automatizan tu WhatsApp normal funcionan bien para un volumen pequeño; si vas a enviar campañas masivas, lo correcto es pasar a la API oficial."
+    a: "Tidio permite conectar WhatsApp en Free con límites. ManyChat Free excluye WhatsApp y Landbot Sandbox es para web. Chatfuel y Wati ofrecen pruebas; comprueba el coste después de la prueba."
+  - q: "¿Qué herramienta elijo para un equipo pequeño?"
+    a: "Para soporte entrante, prueba Tidio; para captar desde redes, revisa ManyChat con un plan compatible. Landbot, Chatfuel y Wati pueden encajar según la integración, el canal y el volumen."
+  - q: "¿Puedo automatizar mi número actual?"
+    a: "Depende de la configuración del proveedor y del número. Comprueba migración, coexistencia, permisos y continuidad de la atención antes de activar el flujo."
+  - q: "¿La API oficial elimina el riesgo de bloqueo?"
+    a: "No. La cuenta debe cumplir las políticas de WhatsApp, los permisos de contacto y las reglas de plantillas aplicables. Meta puede limitar el uso ante incumplimientos."
+  - q: "¿Cuánto cuesta?"
+    a: "Separa suscripción, mensajes, créditos de IA, usuarios e integración. Solicita el coste para tu volumen y país antes de contratar."
 fuentes:
-  - { titulo: "ManyChat — Precios", url: "https://manychat.com/pricing", editor: "ManyChat", fecha: "jun 2026" }
-  - { titulo: "Tidio — Precios", url: "https://www.tidio.com/pricing/", editor: "Tidio", fecha: "jun 2026" }
-  - { titulo: "Wati — Precios", url: "https://www.wati.io/pricing/", editor: "Wati", fecha: "jun 2026" }
-  - { titulo: "Landbot — Precios", url: "https://landbot.io/pricing", editor: "Landbot", fecha: "jun 2026" }
+  - { titulo: "Manychat — plan gratuito", url: "https://help.manychat.com/es/articles/17742189-plan-free", editor: "Manychat", fecha: "dic 2026" }
+  - { titulo: "Manychat — planes y canales", url: "https://help.manychat.com/en/articles/17742215-manychat-subscription-how-to-choose-the-right-one-for-you", editor: "Manychat", fecha: "dic 2026" }
+  - { titulo: "Tidio — planes y precios", url: "https://help.tidio.com/articles/pricing/", editor: "Tidio", fecha: "dic 2026" }
+  - { titulo: "Tidio — integración WhatsApp", url: "https://help.tidio.com/articles/integrations-faq/", editor: "Tidio", fecha: "dic 2026" }
+  - { titulo: "Landbot — planes y precios", url: "https://landbot.io/pricing", editor: "Landbot", fecha: "dic 2026" }
+  - { titulo: "Chatfuel — planes y precios", url: "https://chatfuel.com/docs/billing/chatfuel-plans-and-pricing", editor: "Chatfuel", fecha: "dic 2026" }
+  - { titulo: "Wati — precios", url: "https://www.wati.io/pricing/", editor: "Wati", fecha: "dic 2026" }
+  - { titulo: "WhatsApp — política de mensajería", url: "https://business.whatsapp.com/policy", editor: "Meta", fecha: "dic 2026" }
 bonus:
   intro: "¿Necesitas algo más a medida que un bot cerrado? Para flujos de WhatsApp personalizados:"
   herramientas: ["make", "n8n"]
   nota: "Con Make o n8n puedes montar automatizaciones de WhatsApp a tu medida sobre la API (avisos de pedido, recordatorios de cita, encuestas) cuando ninguna plataforma cerrada te encaja. Y si buscas alternativas a Wati para la API oficial, proveedores como respond.io o 360dialog también la ofrecen."
 ---
 
-Atender WhatsApp a mano consume horas y, fuera de horario, se pierden ventas. La buena noticia: hay herramientas de IA que **responden, captan datos y venden por ti las 24 horas**, sin que tengas que estar pendiente del móvil. Aquí van las que de verdad funcionan para una PyME, qué hace cada una y cuál encaja contigo —sin tecnicismos.
+Si quieres automatizar WhatsApp en una pyme, empieza por una conversación que se repita: confirmar una cita, resolver una duda sobre un pedido o recoger los datos de una solicitud. Para decidir entre herramientas, importa tanto el acceso al canal como el coste y quién atenderá las excepciones.
 
-## [ManyChat](/herramienta/manychat/) y [Tidio](/herramienta/tidio/): empezar rápido y gratis
+## Qué cambia entre las herramientas
 
-**ManyChat** es de los más usados para **vender** por WhatsApp e Instagram: responde 24/7, capta clientes desde un comentario o una historia y manda campañas. Tiene plan gratuito (limitado) y un editor visual donde montas el bot arrastrando bloques; el Pro arranca en unos 15 $/mes. Ideal para tiendas y servicios locales que viven de las redes.
+- **[Tidio](/herramienta/tidio/).** La integración de WhatsApp está disponible incluso en Free, con un límite de 1.000 mensajes de servicio entregados por número al mes. El plan gratuito incluye 50 conversaciones humanas mensuales y una cuota inicial de 50 conversaciones Lyro que no se renueva. Comprueba los límites de la cuenta y las condiciones de las plantillas. [Documentación de integración](https://help.tidio.com/articles/integrations-faq/) y [planes](https://help.tidio.com/articles/pricing/).
+- **[ManyChat](/herramienta/manychat/).** Facilita la captación desde redes sociales. Free admite otros canales, pero excluye WhatsApp. La documentación identifica Pro como una opción con WhatsApp en el nuevo modelo. Confirma la disponibilidad en tu cuenta. [Planes oficiales](https://help.manychat.com/en/articles/17742215-manychat-subscription-how-to-choose-the-right-one-for-you).
+- **[Landbot](/herramienta/landbot/).** Conveniente para diseñar preguntas y clasificar contactos. El Sandbox gratuito sirve para web. La tarifa publicada para Professional más WhatsApp con número propio en la UE es de 160 €/mes con facturación anual o 200 €/mes con facturación mensual, más los cargos de Meta aplicables. [Precios](https://landbot.io/pricing).
+- **[Chatfuel](/herramienta/chatfuel/).** Su documentación actual describe una prueba gratuita de siete días, seguida de una suscripción con cargos de uso. Verifica los créditos, el precio local y las condiciones antes de contratar. [Planes](https://chatfuel.com/docs/billing/chatfuel-plans-and-pricing).
+- **[Wati](/herramienta/wati/).** Ofrece bandeja compartida, asignación de conversaciones y automatización mediante la plataforma oficial de WhatsApp. La oferta publicada incluye una suscripción y cargos asociados a mensajes. Confirma moneda, usuarios, facturación y complementos. [Precios](https://www.wati.io/pricing/).
 
-**Tidio** combina chat en vivo con un bot de IA (Lyro) que responde dudas en tu web, WhatsApp e Instagram, y recupera carritos abandonados. Su plan gratuito cubre hasta 50 conversaciones (tidio.com/pricing, jun 2026). **Mejor para:** tiendas online que quieren unir la web y WhatsApp en un mismo sitio.
+Condiciones revisadas el 28 de diciembre de 2026. Son condiciones publicadas por los proveedores, no resultados de pruebas de rendimiento. Los planes, disponibilidad y tarifas pueden variar por cuenta o país.
 
-## [Landbot](/herramienta/landbot/) y [Chatfuel](/herramienta/chatfuel/): captar y vender en redes
+## Cómo conectar WhatsApp sin perder el control
 
-**Landbot** brilla **captando y guiando**: con su editor visual montas conversaciones que llevan al cliente paso a paso y recogen sus datos sin sonar a robot. Tiene plan gratuito para chatbots web; los planes con WhatsApp suben de precio. **Mejor para:** captar y cualificar leads antes de que hablen con tu equipo.
+La plataforma oficial permite integrar las conversaciones con tus sistemas. Antes de habilitar envíos, verifica el consentimiento, las plantillas cuando correspondan y la [política de mensajería](https://business.whatsapp.com/policy). Utilizar una integración oficial no garantiza que una cuenta nunca sufra restricciones. Comprueba si puedes conservar el número actual y qué ocurre si la conexión se interrumpe.
 
-**Chatfuel** automatiza ventas por WhatsApp, Instagram y Facebook con respuestas de IA y recuperación de ventas. Su plan gratuito llega a 50 conversaciones al mes. **Mejor para:** comercio y agencias que reciben la mayoría de mensajes por redes.
+## Ejemplo ilustrativo: una solicitud de presupuesto
 
-## [Wati](/herramienta/wati/): para equipos y campañas (API oficial)
+El cliente pregunta por un servicio. El flujo recoge únicamente los datos necesarios, consulta información aprobada y crea una tarea para el equipo comercial. Si falta información o la petición es especial, deriva la conversación conservando el contexto. Una persona revisa cualquier propuesta antes de enviarla.
 
-**Wati** es una plataforma sobre la **API oficial de WhatsApp Business**: bandeja compartida para que todo el equipo atienda desde el mismo número, campañas, plantillas aprobadas y chatbots sin código. No tiene plan gratuito (desde ~49 $/mes, wati.io/pricing, jun 2026), pero es lo que necesitas cuando varias personas atienden o quieres enviar campañas sin riesgo. **Mejor para:** equipos con volumen.
-
-## API oficial vs apps sencillas: la diferencia que importa
-
-Es la decisión clave en WhatsApp, y casi nadie la explica claro:
-
-- **Apps sencillas** (ManyChat, Tidio, Chatfuel en su modo básico) trabajan sobre tu WhatsApp normal. Son baratas y se montan en minutos: perfectas para un autónomo o una tienda pequeña.
-- **API oficial de WhatsApp Business** (Wati y similares) es la vía de Meta para negocios: permite que varias personas atiendan el mismo número, enviar campañas masivas con plantillas aprobadas y hacerlo **dentro de las reglas**, sin riesgo de bloqueo.
-
-La regla práctica: empieza con una app sencilla; pásate a la API oficial cuando tengas equipo, volumen o quieras hacer campañas en serio.
-
-## Qué puedes hacer por WhatsApp con IA (ejemplos)
-
-Para aterrizarlo, esto es lo que una PyME monta y deja funcionando solo:
-
-- **Responder al instante 24/7:** horarios, precios, disponibilidad o estado del pedido, contestados al segundo aunque sean las 11 de la noche.
-- **Captar al que pregunta:** quien escribe "¿cuánto cuesta?" recibe respuesta y deja su nombre y necesidad, que te llegan listos para cerrar.
-- **Recuperar ventas:** un recordatorio amable a quien dejó el carrito o no terminó de reservar, sin que tú muevas un dedo.
-- **Llevar Instagram a WhatsApp:** un comentario o una historia se convierten en una conversación de venta en privado.
-- **Avisar y confirmar:** confirmaciones de pedido, recordatorios de cita o de pago, automáticos (esto último, mejor con la API oficial).
-
-La idea no es robotizar el trato, sino quitarte de encima lo repetitivo para que tu tiempo vaya a la venta que de verdad lo merece.
-
-## ¿Cuál elijo?
-
-- **Negocio local o tienda pequeña** → ManyChat o Tidio (gratis, sencillo).
-- **Captación de leads desde la web** → Landbot.
-- **Ventas por Instagram + WhatsApp** → Chatfuel.
-- **Equipo de ventas/soporte con volumen** → Wati (API oficial).
-
-Empieza por la opción gratuita que mejor encaje, monta un flujo simple (saludo → pregunta → respuesta o derivar a una persona) y ve ampliando. Lo importante es **dejar de perder mensajes fuera de horario**. Y si lo tuyo es más dar soporte que vender, mira nuestra guía de [IA para la atención al cliente](/estudios/ia-para-atencion-al-cliente/).
+Si la dificultad está en registrar contactos y recordar el siguiente paso, revisa la [automatización de seguimiento de leads](/guias/automatizar-seguimiento-de-leads/). Si necesitas conectar el canal con soporte y CRM, consulta [cómo automatizar WhatsApp en una empresa](/guias/automatizar-whatsapp-empresa/) y el [servicio de atención al cliente](/servicios/automatizacion-atencion-cliente/).
