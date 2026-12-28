@@ -3,7 +3,7 @@ titulo: "10 skills y packs para sacar más partido a Claude: gratis y de pago"
 seoTitulo: "Mejores skills de Claude: gratis y de pago"
 descripcion: "Una guía para elegir skills de documentos, marketing, diseño y desarrollo, con alternativas gratuitas, dos packs de pago y los costes que debes comprobar."
 fecha: "2026-10-18"
-actualizado: "2026-10-18"
+actualizado: "2026-12-28"
 tema: "Herramientas, costes y decisiones útiles"
 visual: "claude"
 respuesta: "Empieza por el trabajo que repites, no por descargar una biblioteca enorme. Para documentos, revisa primero las capacidades incluidas de Claude. Para una forma propia de trabajar, considera crear una skill. Si necesitas marketing, diseño o desarrollo, selecciona una biblioteca que encaje con ese oficio. Un pack de pago merece la pena cuando su preparación y mantenimiento te evitan trabajo que realmente ibas a hacer."
@@ -286,6 +286,10 @@ La pregunta de compra es: **¿qué trabajo concreto dejaré de hacer y qué segu
 6. Conserva la skill si reduce correcciones o aporta una capacidad útil; modifícala o retírala si añade fricción.
 
 Para skills personales en Claude, la ayuda describe la carga del paquete desde Customize → Skills, con ejecución de código habilitada. Los equipos pueden tener políticas propias. En Claude Code, sigue el método documentado por el repositorio elegido; no asumas que un ZIP pensado para la web contiene todas las dependencias de un plugin técnico. [Uso e instalación en Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+## Cuándo una skill basta y cuándo necesitas conectar el proceso
+
+Si preparas un borrador de seguimiento de una consulta, una skill puede ayudarte a mantener el formato. Si además debes registrar cada consulta en el CRM, evitar duplicados, asignar responsable y recordar el próximo paso, identifica qué aplicaciones intervienen y qué permisos necesita el flujo. Revisa primero las funciones nativas de tu CRM. Para diseñar ese recorrido, consulta la [guía de seguimiento de leads](/guias/automatizar-seguimiento-de-leads/) y el [alcance de una automatización comercial](/servicios/automatizacion-ventas/).
 
 ## Preguntas frecuentes
 

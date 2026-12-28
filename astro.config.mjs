@@ -18,6 +18,20 @@ const ROUTE_LASTMOD = new Map(
   ].map((route) => [route, GUIDES_CLUSTER_LASTMOD]),
 );
 
+// Editorial and commercial revisions genuinely changed on this date.
+const DECEMBER_REFRESH = new Date('2026-12-28T00:00:00.000Z');
+for (const slug of ['mejores-herramientas-ia-whatsapp', 'ia-para-atencion-al-cliente', 'mejores-herramientas-ia-gratis']) {
+  ROUTE_LASTMOD.set(`/estudios/${slug}/`, DECEMBER_REFRESH);
+  ROUTE_LASTMOD.set(`/research/${slug}/`, DECEMBER_REFRESH);
+}
+for (const slug of ['manychat', 'tidio', 'landbot', 'chatfuel', 'wati', 'relevance-ai', 'mailchimp']) {
+  ROUTE_LASTMOD.set(`/herramienta/${slug}/`, DECEMBER_REFRESH);
+  ROUTE_LASTMOD.set(`/tools/${slug}/`, DECEMBER_REFRESH);
+}
+for (const pathname of ['/guias/mejores-skills-claude-gratis-pago/', '/guides/mejores-skills-claude-gratis-pago/', '/servicios/automatizacion-atencion-cliente/', '/servicios/automatizacion-ventas/', '/servicios/automatizacion-procesos/', '/services/customer-support/', '/services/sales/', '/services/operations/']) {
+  ROUTE_LASTMOD.set(pathname, DECEMBER_REFRESH);
+}
+
 export default defineConfig({
   site: 'https://agentesva.com',
   output: 'static',
@@ -44,7 +58,7 @@ export default defineConfig({
         const enUrl = english ? item.url : alternate ? new URL(alternate, item.url).href : undefined;
         const esUrl = english ? alternate ? new URL(alternate, item.url).href : undefined : item.url;
         const seoRefresh = /^\/(herramienta(?:s)?|cursos|recursos|servicios)\//.test(pathname) || ['/precios-automatizacion-ia/','/como-trabajamos/'].includes(pathname);
-        return { ...item, lastmod: english || seoRefresh || pathname === '/es/' ? new Date('2026-09-06T00:00:00Z') : originalLastmod,
+        return { ...item, lastmod: ROUTE_LASTMOD.has(pathname) ? originalLastmod : (english || seoRefresh || pathname === '/es/' ? new Date('2026-09-06T00:00:00Z') : originalLastmod),
           links: enUrl && esUrl ? [{lang:'en',url:enUrl},{lang:'es',url:esUrl},{lang:'x-default',url:enUrl}] : undefined };
 
       },
