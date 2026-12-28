@@ -2,6 +2,16 @@
 
 Historial de releases de agentesva.com. Formato inspirado en [Keep a Changelog](https://keepachangelog.com/es/); versiones `MAYOR.MENOR.PARCHE.MICRO` (ver `VERSION`).
 
+## [0.10.3.0] - 2026-12-28
+
+### Fixed
+- Las comparativas de WhatsApp, atención al cliente e IA gratuita y siete fichas de herramientas reflejan los planes, canales y límites verificados en diciembre. Se eliminan garantías de ausencia de bloqueo y valoraciones numéricas sin metodología en los estudios revisados.
+
+### Changed
+- Las guías bilingües de Claude y los estudios destacados ayudan a decidir cuándo basta una herramienta y cuándo conviene conectar un flujo comercial.
+- Las preguntas frecuentes de atención, ventas y operaciones aclaran los requisitos, costes de uso y alternativas para un primer proyecto.
+- El sitemap identifica las 28 rutas revisadas con la fecha de actualización editorial.
+
 ## [0.10.2.0] - 2026-10-19
 
 ### Fixed
