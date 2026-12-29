@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-29",
+  "count": 1,
+  "selected": [
+    {
+      "titulo": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "fecha": "2026-12-29T11:11:29.000Z",
+      "resumen": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing ",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "anthropic-removes-claude-feature-that-silently-scanned-your-",
+      "signals": {
+        "hn": 200,
+        "reddit": 0,
+        "social": 0.6976745440681236,
+        "relevance": 1,
+        "freshness": 0.9407127932098766,
+        "authority": 0.9
+      },
+      "score": 0.8451,
+      "tema": "Código"
+    }
+  ]
+}
