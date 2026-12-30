@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T12:34:43.991Z",
+  "candidates": [
+    {
+      "titulo": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "fecha": "2026-12-29T11:11:29.000Z",
+      "resumen": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing ",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "anthropic-removes-claude-feature-that-silently-scanned-your-",
+      "signals": {
+        "hn": 909,
+        "reddit": 0,
+        "social": 0.8963404776658243,
+        "relevance": 1,
+        "freshness": 0.2947917361111112,
+        "authority": 0.9
+      },
+      "score": 0.8376
+    },
+    {
+      "titulo": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "fecha": "2026-12-30T11:00:48.000Z",
+      "resumen": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027.\nIt's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "google-pulls-yet-another-pixel-ai-feature-that-it-hyped-at-l",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 1,
+        "freshness": 0.9565124151234567,
+        "authority": 0.9
+      },
+      "score": 0.5335
+    }
+  ]
+}
