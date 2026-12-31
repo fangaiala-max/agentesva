@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-31",
+  "count": 1,
+  "selected": [
+    {
+      "titulo": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "fecha": "2026-12-30T11:00:48.000Z",
+      "resumen": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027.\nIt's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of",
+      "fuente": {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "slugSugerido": "google-pulls-yet-another-pixel-ai-feature-that-it-hyped-at-l",
+      "signals": {
+        "hn": 0,
+        "reddit": 0,
+        "social": 0,
+        "relevance": 1,
+        "freshness": 0.28108473765432107,
+        "authority": 0.9
+      },
+      "score": 0.4322,
+      "tema": "Marketing"
+    }
+  ]
+}
